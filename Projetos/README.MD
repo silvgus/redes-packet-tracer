@@ -31,27 +31,4 @@ projetos/
    ```
 3. Entre na pasta do projeto e abra o arquivo `.pkt`.
 
-## Modelo de README para cada projeto
 
-```markdown
-# Nome do projeto
-
-## Objetivo
-O que a rede precisa fazer.
-
-## Topologia
-![Topologia](topologia.png)
-
-## Endereçamento
-| Dispositivo | Interface | IP | Máscara | Gateway |
-|-------------|-----------|----|---------|---------|
-
-## Conceitos aplicados
-- 
-
-## Testes
-Comandos usados (ping, tracert, show) e resultados obtidos.
-
-## Aprendizados
-Problemas encontrados e como foram resolvidos.
-```
